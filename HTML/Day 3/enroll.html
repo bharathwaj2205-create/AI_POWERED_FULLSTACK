@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrollment</title>
+</head>
+<body>
+    <center>
+    <header>
+        <h1>Student Course Registration </h1>
+    </header>
+   
+    
+    <form>
+        <table cellspacing="8" cellpadding="5" >
+            <tr>
+                <td>
+                    <label for="name">Full Name:* </label></td>
+                    <td><input type="text" id="name" placeholder="Full Name" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                   <label for="mail">Email Address:*</label></td>
+                     <td><input type="gmail" id="mail" placeholder="Email" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="num">Mobile Number:*</label></td>
+                   <td> <input type="tel" id="num" placeholder="Mobile Number" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="gender">Gender:</label></td>
+                   <td> <input type="radio" id="gender" name="gender" value="male">male
+                    <input type="radio" id="gender" name="gender" value="female">female
+                </td>
+            </tr>
+            <tr>
+                <td>
+                   <label for="location">Location:*</label></td>
+                  <td> <input type="text" id="location" placeholder="Location" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="degree">Highest Qualification</label></td>
+                   <td> <select id="degree" >
+                        <option value="" disabled selected >-- Select Course --</option>
+                    <option value="Engg">B.E/B.Tech</option>
+                    <option value="bsc">B.Sc</option>
+                    <option value="bca">BCA</option>
+                    <option value="mca">MCA</option>
+                    <option value="msc">M.Sc</option></select>
+
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="pass" >Year of Passing:*</label></td>
+                    <td><input type="number" id="pass" maxlength="4" placeholder="Year of passing" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="status">Current Status:</label></td>
+                   <td><input type="radio" id="status" value="fresfer">Fresher
+                    <input type="radio" id="status" value="Final year">Final year
+                    <input type="radio" id="status" value=" carrer Gap">Career Gap
+                    <!-- <input type="radio" id="status" value="working">Working Professional -->
+
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="course">Select Course</label></td>
+                   <td> <select name="" id="course">
+                         <option value="" disabled selected >-- Select Course --</option>
+                    <option value="Full Stack Web Development">Full Stack Web Development</option>
+                    <option value="Java Full Stack Development">Java Full Stack Development</option>
+                    <option value="Python & Data Science">Python & Data Science</option>
+                    <option value="Software Testing">Software Testing</option>
+                    <option value="Cloud & DevOps">Cloud & DevOps</option>
+                </select>
+                    
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="mode">Preferred Training Mode:</label></td>
+                   <td> <input type="radio" id="mode">Offline
+                    <input type="radio" id="mode">online
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="resume">Upload Resume:*</label> </td>
+                    <td><input type="file" id="resume"></td>
+               
+            </tr>
+            <tr>
+                <td>
+                    <label for="tells">About Yourself & Career Goals:</label>
+                </td>
+                <td><textarea name="tell" id="tells">Tell us about yours...</textarea></td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <label for="branch">Preferred Branch: </label></td>
+                   <td><select name="branch" id="branch">
+                        <option value="" disabled selected >-- Select Course --</option>
+                        <option value="kk nagar">K K Nagar</option>
+                         <option value="Navalur">Navalur</option>
+                    </select>
+                </td>
+            </tr>
+            
+            <tr  colspan="4" align="center">
+                <td>
+                    <button type="submit">Submit</button></td>
+                   <td> <button type="reset">Reset</button>
+                </td>
+            </tr>
+            
+          
+                
+            
+        </table>
+    </form>
+</body>
+</center>
+<footer>
+    <br><br><br>
+     <center>
+    <button><a href="index.html">Home</a></button>
+    <button><a href="course.html">Courses</a></button>
+    </center>
+</footer>
+</html>
