@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+.container{
+    display: grid;
+    gap: 15px;
+    padding: 10px;
+    margin: 10px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,150px);
+    background-color: rgb(174, 223, 223);
+    
+}
+ 
+.box1{
+    
+    background-color: rgb(6, 225, 152);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box2{
+    
+    background-color: rgb(238, 5, 5);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box3{
+    
+    background-color: rgb(226, 13, 152);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box4{
+    
+    background-color: rgb(170, 249, 0);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box5{
+    
+    background-color: rgb(123, 7, 239);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box6{
+    
+    background-color: rgb(244, 179, 3);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box7{
+    
+    background-color: rgb(32, 6, 225);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box8{
+    
+    background-color: rgb(4, 73, 83);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.box9{
+    
+    background-color: rgb(207, 18, 245);
+    margin: 10px;
+    padding: 30px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
